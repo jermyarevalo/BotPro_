@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bot ByP</title>
+<style>
+    /* Fuentes y colores */
+    @import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+
+    body {
+        font-family: 'Roboto', sans-serif;
+        margin: 0;
+        padding: 0;
+        background-color: #f0f4f8;
+        scroll-behavior: smooth;
+    }
+
+    /* Menú fijo */
+    nav {
+        position: fixed;
+        top: 0;
+        width: 100%;
+        background-color: #001f3f; /* azul oscuro */
+        color: white;
+        padding: 10px 0;
+        z-index: 1000;
+        box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+    }
+
+    nav ul {
+        list-style: none;
+        display: flex;
+        justify-content: center;
+        margin: 0;
+        padding: 0;
+    }
+
+    nav ul li {
+        margin: 0 20px;
+    }
+
+    nav ul li a {
+        color: white;
+        text-decoration: none;
+        font-weight: bold;
+        transition: color 0.3s;
+    }
+
+    nav ul li a:hover {
+        color: #ffcc00;
+    }
+
+    header {
+        background-color: #001f3f;
+        color: white;
+        padding: 120px 20px 60px; /* espacio para el menú */
+        text-align: center;
+    }
+
+    header img {
+        width: 180px;
+        height: auto;
+        border-radius: 15px;
+        margin-bottom: 20px;
+    }
+
+    header h1 {
+        font-size: 2.5em;
+        margin: 0;
+    }
+
+    main {
+        max-width: 1000px;
+        margin: auto;
+        padding: 20px;
+    }
+
+    section {
+        background-color: white;
+        margin: 40px 0;
+        padding: 30px;
+        border-radius: 15px;
+        box-shadow: 0px 4px 15px rgba(0,0,0,0.1);
+    }
+
+    section h2 {
+        color: #001f3f;
+        margin-bottom: 15px;
+    }
+
+    section p, section li {
+        color: #333;
+        line-height: 1.6;
+    }
+
+    section ul {
+        list-style-type: square;
+        padding-left: 20px;
+    }
+
+    .gallery {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .gallery img {
+        width: 150px;
+        margin: 10px;
+        border-radius: 10px;
+        border: 2px solid #001f3f;
+    }
+
+    footer {
+        background-color: #001f3f;
+        color: white;
+        text-align: center;
+        padding: 20px;
+    }
+
+    footer a {
+        color: #ffcc00;
+        text-decoration: none;
+        margin: 0 10px;
+    }
+
+    /* Responsive */
+    @media(max-width: 768px) {
+        nav ul {
+            flex-direction: column;
+        }
+
+        nav ul li {
+            margin: 10px 0;
+        }
+
+        header h1 {
+            font-size: 2em;
+        }
+
+        .gallery img {
+            width: 120px;
+        }
+    }
+</style>
+</head>
+<body>
+
+<!-- Menú de navegación -->
+<nav>
+    <ul>
+        <li><a href="#acerca">Acerca</a></li>
+        <li><a href="#galeria">Galería</a></li>
+        <li><a href="#extras">Extras</a></li>
+        <li><a href="#politica">Política</a></li>
+        <li><a href="#terminos">Términos</a></li>
+    </ul>
+</nav>
+
+<header>
+    <img src="logo-byp.png" alt="Logo ByP">
+    <h1>Bienvenido al Bot ByP</h1>
+</header>
+
+<main>
+    <section id="acerca">
+        <h2>Acerca del Bot</h2>
+        <p>El Bot ByP está diseñado para ayudarte a organizar tu servidor de Discord, automatizar tareas, moderar chats y ofrecer comandos personalizados. Facilita la gestión de miembros y mejora la experiencia de todos en tu servidor.</p>
+    </section>
+
+    <section id="galeria">
+        <h2>Galería de Imágenes</h2>
+        <p>Explora algunas imágenes que muestran las funcionalidades y estilo del Bot ByP.</p>
+        <div class="gallery">
+    <img src="comandos.png" alt="Comandos del Bot">
+    <img src="moderacion.png" alt="Moderación Automática">
+    <img src="estadisticas.png" alt="Panel de Estadísticas">
+</div>
+
+        </div>
+    </section>
+
+    <section id="extras">
+        <h2>Características Extras</h2>
+        <ul>
+            <li>Comandos de moderación automática.</li>
+            <li>Alertas y notificaciones personalizables.</li>
+            <li>Roles y permisos gestionables desde el bot.</li>
+            <li>Integración con otras plataformas de manera sencilla.</li>
+            <li>Panel de estadísticas y logs del servidor.</li>
+        </ul>
+    </section>
+
+    <section id="politica">
+        <h2>Política de Privacidad</h2>
+        <p>Respetamos la privacidad de todos los usuarios. No compartimos información personal y solo recopilamos datos necesarios para el funcionamiento del bot. Los datos se almacenan de forma segura y se utilizan exclusivamente para mejorar la experiencia del servidor.</p>
+    </section>
+
+    <section id="terminos">
+        <h2>Términos de Uso</h2>
+        <p>El uso del Bot ByP implica aceptar sus condiciones. Se prohíbe usar el bot para enviar spam, realizar actividades ilegales o dañar la experiencia de otros usuarios. El bot puede ser actualizado sin previo aviso y su uso es bajo tu responsabilidad.</p>
+    </section>
+</main>
+
+<footer>
+    <p>&copy; 2025 ByP Bot | <a href="#politica">Política de Privacidad</a> | <a href="#terminos">Términos de Uso</a></p>
+</footer>
+
+</body>
+</html>
